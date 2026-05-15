@@ -1,0 +1,24 @@
+# ====================================================================
+# CONFIGURACIÓN DE STREAMLIT
+# Personalización de la interfaz gráfica
+# ====================================================================
+
+[theme]
+primaryColor = "#667eea"
+backgroundColor = "#f8f9fa"
+secondaryBackgroundColor = "#e8eaf6"
+textColor = "#2c3e50"
+font = "sans serif"
+
+[client]
+maxUploadSize = 200
+
+[logger]
+level = "info"
+
+[browser]
+GatherUsageStats = false
+
+[server]
+maxUploadSize = 200
+enableXsrfProtection = true

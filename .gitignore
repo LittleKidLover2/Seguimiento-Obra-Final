@@ -1,0 +1,64 @@
+# ====================================================================
+# GITIGNORE - Archivos a ignorar en Git
+# ====================================================================
+
+# Secretos y credenciales
+.streamlit/secrets.toml
+.env
+.env.local
+.env.*.local
+
+# Datos locales
+data/
+uploads/
+*.xlsx
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Entorno virtual
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+
+# Cache de Streamlit
+.streamlit/
+*.streamlit.cache
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
